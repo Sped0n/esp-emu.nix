@@ -8,15 +8,15 @@ let
   sources = {
     x86_64-linux = {
       target = "x86_64-unknown-linux-gnu";
-      hash = "sha256-VgI2NE/WncjXS8hix5rqAfemmsYmrj9UsbCUa7zgeME=";
+      hash = "sha256-tLektbAqrpGFFFGNkWOFLsVLS0/PQN7X6dUeBIAf6sI=";
     };
     aarch64-linux = {
       target = "aarch64-unknown-linux-gnu";
-      hash = "sha256-VIGihAxrUh1XcJ0ffK0D+8/p2+2v2ijX0mNdLLvtq9U=";
+      hash = "sha256-VytQeLShIHnQcnEn8klRohdd52nnUM9afKBCiYVqAz4=";
     };
     aarch64-darwin = {
       target = "aarch64-apple-darwin";
-      hash = "sha256-JAbb7AS8uO4gflEsu5ioxUeMna2U7hjxs7FMOEq1628=";
+      hash = "sha256-BikCxHz2b0lcYI1XqdvWF4fuq+Y1L3Hd22K1NJ8rdnU=";
     };
   };
   source =
@@ -25,7 +25,7 @@ let
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "esp-emu";
-  version = "1.2.0";
+  version = "1.3.0";
 
   src = fetchurl {
     url = "https://github.com/espressif/esp-emulator/releases/download/v${finalAttrs.version}/esp-emu-${finalAttrs.version}-${source.target}.tar.gz";
